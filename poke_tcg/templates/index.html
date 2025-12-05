@@ -1,0 +1,45 @@
+{% extends 'base.html' %}
+
+{% block title %}Página Inicial - PokéBooster{% endblock %}
+
+{% block content %}
+    <div class="p-5 mb-4 bg-light rounded-3">
+        <div class="container-fluid py-5">
+            <h1 class="display-5 fw-bold">Bem-vindo, {{ nome_html }}!</h1>
+            <p class="col-md-8 fs-4">Saudações da cidade de {{ cidade }}.</p>
+            <p>Pronto para ver sua coleção e abrir novos pacotes?</p>
+        </div>
+
+    </div>
+    <div class="d-flex justify-content-between align-items-center mb-4">
+        <h2>Minha Coleção ({{ nome_html }})</h2>
+        <button id="btn-abrir-pacote" class="btn btn-primary btn-lg">
+            Abrir Pacote!
+        </button>
+    </div>
+    
+    <div id="galeria-principal" class="row">
+        <div class="text-center mt-5">
+            <div class="spinner-border text-primary" role="status">
+                <span class="visually-hidden">Carregando Pokédex...</span>
+            </div>
+            <p>Carregando Pokédex...</p>
+        </div>cd
+    </div>
+
+    <div class="modal fade" id="modal-cartas-reveladas" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog modal-lg modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title">Cartas Reveladas!</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body" id="corpo-modal-cartas">
+                    <!-- As cartas serão inseridas aqui pelo JavaScript -->
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+{% endblock %}
